@@ -34,10 +34,12 @@ const pastries = {
 
 let currentQ = 0;
 let scores = { E: 0, I: 0, S: 0, N: 0, T: 0, F: 0, J: 0, P: 0 };
+let history = [];
 
 function startQuiz() {
     currentQ = 0;
     scores = { E: 0, I: 0, S: 0, N: 0, T: 0, F: 0, J: 0, P: 0 };
+    history = [];
     showScreen('quiz-screen');
     renderQuestion();
 }
@@ -59,6 +61,11 @@ function renderQuestion() {
     const progressPercent = Math.round((currentQ / questions.length) * 100);
     document.getElementById('progress-fill').style.width = `${progressPercent}%`;
 
+    const prevBtn = document.getElementById('prev-btn');
+    if (prevBtn) {
+        prevBtn.style.display = currentQ > 0 ? 'inline-block' : 'none';
+    }
+
     const container = document.getElementById('options-container');
     container.innerHTML = '';
     q.a.forEach(opt => {
@@ -73,6 +80,7 @@ function renderQuestion() {
 function handleAnswer(type) {
     if (scores.hasOwnProperty(type)) {
         scores[type]++;
+        history[currentQ] = type;
     }
     currentQ++;
     if (currentQ < questions.length) {
@@ -81,6 +89,16 @@ function handleAnswer(type) {
         document.getElementById('progress-fill').style.width = '100%';
         showResult();
     }
+}
+
+function prevQuestion() {
+    if (currentQ <= 0) return;
+    currentQ--;
+    const lastType = history[currentQ];
+    if (lastType && scores[lastType] > 0) {
+        scores[lastType]--;
+    }
+    renderQuestion();
 }
 
 function showResult() {
