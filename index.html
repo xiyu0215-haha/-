@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>你有「餅」嗎？—— 送禮一點都不「南」！</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=2">
     <script src="chart.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
 </head>
@@ -48,10 +48,6 @@
         </div>
 
         <div id="options-container" class="options-container"></div>
-
-        <div class="quiz-nav">
-            <button id="prev-btn" class="prev-btn" onclick="prevQuestion()">← 上一題</button>
-        </div>
     </div>
 
     <div id="result-screen" class="screen">
@@ -108,6 +104,10 @@
 
         <button class="btn" style="background: var(--main-green); margin-bottom: 20px;" onclick="restartQuiz()">🔄 再測一次</button>
     </div>
+</div>
+
+<div class="quiz-nav">
+    <button id="prev-btn" class="prev-btn" onclick="prevQuestion()">← 上一題</button>
 </div>
 
 <script src="script.js"></script>
