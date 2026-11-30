@@ -31,15 +31,12 @@ const pastries = {
     "ESTP": { name: "棗泥核桃糕", tag: "濃郁果斷、熱情冒險", desc: "生活的熱情開拓者。行動力爆棚，想到什麼就立刻去做，享受當下的每一刻精彩！", item: "運動智能手環", perf: "78%", g1Name: "小漢餅", g1Mbti: "ISFJ", g2Name: "平安龜", g2Mbti: "ISTJ", prod: "養生南棗核桃糕禮盒", prodDesc: "濃郁果斷的頂級精力來源", link: "https://minxuniv-design.github.io/hhh/" },
     "ESFP": { name: "年貨零嘴", tag: "繽紛熱鬧、派對靈魂", desc: "生活中的派對主角。走到哪裡歡樂就到哪裡，極具感染力，是聚會不可或缺的情緒價值擔當！", item: "便攜藍牙音響", perf: "65%", g1Name: "平安龜", g1Mbti: "ISTJ", g2Name: "綠豆椪", g2Mbti: "ESFJ", prod: "歡樂澎湃年貨零嘴大禮包", prodDesc: "派對聚會不可或缺的歡樂源泉", link: "https://minxuniv-design.github.io/hhh/" }
 };
-
 let currentQ = 0;
 let scores = { E: 0, I: 0, S: 0, N: 0, T: 0, F: 0, J: 0, P: 0 };
-let history = [];
 
 function startQuiz() {
     currentQ = 0;
     scores = { E: 0, I: 0, S: 0, N: 0, T: 0, F: 0, J: 0, P: 0 };
-    history = [];
     showScreen('quiz-screen');
     renderQuestion();
 }
@@ -61,11 +58,6 @@ function renderQuestion() {
     const progressPercent = Math.round((currentQ / questions.length) * 100);
     document.getElementById('progress-fill').style.width = `${progressPercent}%`;
 
-    const prevBtn = document.getElementById('prev-btn');
-    if (prevBtn) {
-        prevBtn.style.display = currentQ > 0 ? 'inline-block' : 'none';
-    }
-
     const container = document.getElementById('options-container');
     container.innerHTML = '';
     q.a.forEach(opt => {
@@ -80,7 +72,6 @@ function renderQuestion() {
 function handleAnswer(type) {
     if (scores.hasOwnProperty(type)) {
         scores[type]++;
-        history[currentQ] = type;
     }
     currentQ++;
     if (currentQ < questions.length) {
@@ -89,16 +80,6 @@ function handleAnswer(type) {
         document.getElementById('progress-fill').style.width = '100%';
         showResult();
     }
-}
-
-function prevQuestion() {
-    if (currentQ <= 0) return;
-    currentQ--;
-    const lastType = history[currentQ];
-    if (lastType && scores[lastType] > 0) {
-        scores[lastType]--;
-    }
-    renderQuestion();
 }
 
 function showResult() {
@@ -210,3 +191,4 @@ function renderChart() {
 function restartQuiz() {
     showScreen('start-screen');
 }
+
