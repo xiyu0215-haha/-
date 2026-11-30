@@ -193,34 +193,6 @@ body {
     background: #FFF0D6;
 }
 
-.quiz-nav {
-    position: fixed;
-    right: 24px;
-    bottom: 20px;
-    z-index: 999;
-}
-
-.prev-btn {
-    background: none !important;
-    background-color: transparent !important;
-    border: none !important;
-    outline: none !important;
-    box-shadow: none !important;
-    padding: 4px 6px;
-    color: #E65C40 !important;
-    font-size: 1rem;
-    font-weight: 900;
-    cursor: pointer;
-}
-
-.prev-btn:hover {
-    opacity: 0.8;
-}
-
-.prev-btn:active {
-    opacity: 0.5;
-}
-
 .result-card {
     background: #FFF;
     border: 3px solid var(--main-brown);
@@ -394,3 +366,4 @@ body {
     margin-top: 10px;
     box-shadow: 2px 2px 0px var(--main-brown);
 }
+
