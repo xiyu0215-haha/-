@@ -136,7 +136,7 @@ body {
     background: #E8D5C4;
     border-radius: 10px;
     border: 2px solid var(--main-brown);
-    margin-bottom: 12px;
+    margin-bottom: 16px;
     overflow: hidden;
 }
 
@@ -145,29 +145,6 @@ body {
     background: var(--main-green);
     width: 0%;
     transition: width 0.3s ease;
-}
-
-.quiz-nav {
-    display: flex;
-    justify-content: flex-start;
-    margin-bottom: 12px;
-}
-
-.prev-btn {
-    background: #FFF;
-    color: var(--main-brown);
-    border: 2px solid var(--main-brown);
-    padding: 8px 16px;
-    font-size: 0.95rem;
-    font-weight: 700;
-    border-radius: 20px;
-    cursor: pointer;
-    box-shadow: 2px 2px 0px var(--main-brown);
-}
-
-.prev-btn:active {
-    transform: translate(1px, 1px);
-    box-shadow: 1px 1px 0px var(--main-brown);
 }
 
 .question-card {
@@ -214,6 +191,27 @@ body {
 
 .option-btn:active {
     background: #FFF0D6;
+}
+
+.quiz-nav {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.prev-btn {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 4px 2px;
+    color: var(--main-red);
+    font-size: 0.95rem;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.prev-btn:active {
+    opacity: 0.7;
 }
 
 .result-card {
