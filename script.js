@@ -14,6 +14,7 @@ const questions = [
 ];
 
 const pastries = {
+    
     "INTJ": { name: "無麩質巴斯克乳酪米蛋糕", tag: "跨界美學自律家", desc: "你挑點心既想試新奇跨界又重成分原則，高開放與自律者最愛米食配乳酪的無麩質輕盈感。", item: "降噪耳機 & 沉香香氛", perf: "95%", g1Name: "蘋果酥", g1Mbti: "ENFP", g2Name: "棗泥核桃糕", g2Mbti: "INTP", prod: "舊振南 無麩質巴斯克乳酪米蛋糕", prodDesc: "傳統米食與濃郁乳酪的跨界之作，輕盈無負擔", link: "https://minxuniv-design.github.io/hhh/" },
     "INTP": { name: "棗泥核桃糕", tag: "深沉內斂思考者", desc: "冷靜愛深思的你偏愛能補腦的厚實原味，醇厚棗泥搭香脆核桃越嚼越有層次，最適合獨處沉澱。", item: "邏輯益智拼圖", perf: "88%", g1Name: "烏魚子起司煎餅", g1Mbti: "ENTJ", g2Name: "無麩質巴斯克乳酪米蛋糕", g2Mbti: "INTJ", prod: "舊振南 棗泥核桃糕", prodDesc: "慢火熬煮醇厚棗泥包裹核桃香，深沉耐人尋味", link: "https://minxuniv-design.github.io/hhh/" },
     "ENTJ": { name: "烏魚子起司煎餅", tag: "大膽破框探險家", desc: "自帶氣場又愛突破的你對強烈感官對比最敏銳，台式烏魚子鹹鮮撞濃郁起司，一拿出來就是全場焦點。", item: "精緻皮革萬用手帳", perf: "98%", g1Name: "棗泥核桃糕", g1Mbti: "INTP", g2Name: "蘋果酥", g2Mbti: "INFP", prod: "舊振南 烏魚子起司煎餅", prodDesc: "台式鹹鮮海味遇上濃郁起司，大膽破框的話題首選", link: "https://minxuniv-design.github.io/hhh/" },
