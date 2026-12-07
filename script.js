@@ -108,7 +108,9 @@ function showResult() {
     document.getElementById('res-product-desc').innerText = p.prodDesc;
     
     const buyBtn = document.getElementById('res-buy-link');
-    if (buyBtn) buyBtn.href = p.link;
+    if (buyBtn) {
+        buyBtn.href = "https://minxuniv-design.github.io/nnn/";
+    }
 
     renderSvgIcon();
     showScreen('result-screen');
